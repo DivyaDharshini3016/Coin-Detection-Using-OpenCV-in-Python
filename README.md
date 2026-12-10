@@ -5,14 +5,17 @@
 To develop a Python program using OpenCV to detect and count the total number of coins present in an image by applying image processing techniques such as grayscale conversion, thresholding, morphological operations, blob detection and contour detection.
 
 ## SOFTWARE REQUIRED
+
 Programming Language: Python
+
 Platform: Anaconda Jupyter Notebook
+
 Libraries:
 OpenCV (cv2)
 NumPy
 Matplotlib
 
-### Input Image: Coin.jpg
+### Input Image: Coin.png
 ## ALGORITHM
 
 1. Import the required libraries: OpenCV, NumPy and Matplotlib.
@@ -103,13 +106,16 @@ plt.show()
 ```
 
 ## OUTPUT
-<img width="236" height="35" alt="image" src="https://github.com/user-attachments/assets/d3683259-aa71-4256-b839-bfade279a1b9" />
 
-<img width="367" height="478" alt="image" src="https://github.com/user-attachments/assets/c7b0ad34-baa0-4cb9-99f4-ef11fd339ee0" />
+<img width="367" height="478" alt="Screenshot 2026-12-10 183216" src="https://github.com/user-attachments/assets/e8250dda-87c0-4f7e-9cab-3209a1e13dc0" />
 
-<img width="387" height="487" alt="image" src="https://github.com/user-attachments/assets/0d2444f7-0ca1-4bf3-9e16-464d522d53ff" />
+<img width="236" height="35" alt="Screenshot 2026-12-10 183251" src="https://github.com/user-attachments/assets/bfce91c9-99df-4a16-b14f-2c606a823086" />
 
-<img width="833" height="242" alt="image" src="https://github.com/user-attachments/assets/4422205f-ee7d-408d-9dc5-a307c7de45fc" />
+
+<img width="387" height="487" alt="Screenshot 2026-12-10 183306" src="https://github.com/user-attachments/assets/37c89b6c-4b1d-4ff6-b6d7-907a56b7c207" />
+
+<img width="833" height="242" alt="Screenshot 2026-12-10 183323" src="https://github.com/user-attachments/assets/ac20aa03-0fd5-4ce9-82ee-8b6832a64513" />
+
 
 ## RESULT
 
